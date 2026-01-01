@@ -1,0 +1,18 @@
+{
+  "type": "module",
+  "name": "only-2hrs",
+  "version": "1.0.0",
+  "main": "server2.js",
+  "scripts": {
+    "start": "node server2.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2"
+  },
+  "license": "MIT"
+}
